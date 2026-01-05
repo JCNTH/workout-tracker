@@ -1,0 +1,521 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0637F906050491EA8AD2FABB /* ProgressViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80657708AC00A74CA47D0B35 /* ProgressViewModel.swift */; };
+		17DDBEF2E0F3FEC277302AAC /* ProgressTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE8B903F079D584A914F7422 /* ProgressTabView.swift */; };
+		1A2B3C4D5E6F7A8B9C0D1E2F /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6A7B8C9D0E1F2 /* HistoryView.swift */; };
+		EXST1234567890ABCDEF1234 /* ExerciseStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EXST0987654321FEDCBA0987 /* ExerciseStatsView.swift */; };
+		PRST1234567890ABCDEF5678 /* ProgramStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = PRST0987654321FEDCBA5678 /* ProgramStatsView.swift */; };
+		2866A0315C8F389A005277A2 /* FitTrackApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DC92EA64FA76C7A468BA3F9 /* FitTrackApp.swift */; };
+		62C393268A83D3FF9C76D11F /* WorkoutLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E846362769B2F41A29A94EB9 /* WorkoutLogView.swift */; };
+		7FDDA706EADB452D32C274EF /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 656CE315442752F5E078488C /* MainTabView.swift */; };
+		8239D0E2C0E525EB37F3D9C3 /* TodayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 014473E635EC6DF38FACA053 /* TodayViewModel.swift */; };
+		89ACD63E97B176F28F2ECD89 /* HealthKitSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 999D1D82AE175942C31A2D07 /* HealthKitSettingsView.swift */; };
+		976B243A0D675B99B8D52117 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 21062746B7E486B1CE18E6BF /* Assets.xcassets */; };
+		992A2B4F4363B12B9EE98B0C /* SupabaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A0DB1A781EE9A85FF86B71E /* SupabaseClient.swift */; };
+		9C4DD60F6EB1EB711F748A98 /* SplitManagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B84B7D30319898861803BF9 /* SplitManagerView.swift */; };
+		BAF2E6C04A28239FA47C916B /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 700751FAFAEB9883E87F9FA9 /* Supabase */; };
+		BBA256CF50AA03F67E2F1665 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 089D1C6DB78C70C389DF00E7 /* AuthView.swift */; };
+		BDFD725EB33FA4B7789FFB02 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98924D0FD9ACFDDE4B51001A /* HealthKitService.swift */; };
+		C9DCB7A0174BBA4D42CDDE13 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1188529256C0D5DCC56AD06 /* ProfileView.swift */; };
+		D2B7741018D99C99F3E79646 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08AD0DB28074E37EFCD0279A /* Models.swift */; };
+		DA55DA4F4C51BCB9DD9794E8 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC2F9030C5A7CBA26A5E186C /* TodayView.swift */; };
+		DFC9EF06969CE2CC846B7701 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C3315BEB8A24837465BB802 /* KeychainService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		014473E635EC6DF38FACA053 /* TodayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayViewModel.swift; sourceTree = "<group>"; };
+		053108AC8BBB9B65EBA44741 /* FitTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F6A7B8C9D0E1F2 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		EXST0987654321FEDCBA0987 /* ExerciseStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseStatsView.swift; sourceTree = "<group>"; };
+		PRST0987654321FEDCBA5678 /* ProgramStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramStatsView.swift; sourceTree = "<group>"; };
+		089D1C6DB78C70C389DF00E7 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		08AD0DB28074E37EFCD0279A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		21062746B7E486B1CE18E6BF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2C3315BEB8A24837465BB802 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		3B84B7D30319898861803BF9 /* SplitManagerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitManagerView.swift; sourceTree = "<group>"; };
+		4DC92EA64FA76C7A468BA3F9 /* FitTrackApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitTrackApp.swift; sourceTree = "<group>"; };
+		656CE315442752F5E078488C /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		7A0DB1A781EE9A85FF86B71E /* SupabaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseClient.swift; sourceTree = "<group>"; };
+		80657708AC00A74CA47D0B35 /* ProgressViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressViewModel.swift; sourceTree = "<group>"; };
+		98924D0FD9ACFDDE4B51001A /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		999D1D82AE175942C31A2D07 /* HealthKitSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitSettingsView.swift; sourceTree = "<group>"; };
+		AE8B903F079D584A914F7422 /* ProgressTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressTabView.swift; sourceTree = "<group>"; };
+		D1188529256C0D5DCC56AD06 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		DC2F9030C5A7CBA26A5E186C /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		E846362769B2F41A29A94EB9 /* WorkoutLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutLogView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AF2C9E31E7A4151E26C25FD4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BAF2E6C04A28239FA47C916B /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		035EFFCE01A44DD60BFA5ED1 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				DC2F9030C5A7CBA26A5E186C /* TodayView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		0F581130595A69F02D150591 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				80657708AC00A74CA47D0B35 /* ProgressViewModel.swift */,
+				014473E635EC6DF38FACA053 /* TodayViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		301EE577968C3139AEBF90AF = {
+			isa = PBXGroup;
+			children = (
+				9FB3C778B1465DF47506BDE5 /* FitTrack */,
+				AEA38702B705DAEA72C53EAD /* Products */,
+				BFD518322F0B2E3A00F85D19 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		35920DA7F773B8E35B44B366 /* Split */ = {
+			isa = PBXGroup;
+			children = (
+				3B84B7D30319898861803BF9 /* SplitManagerView.swift */,
+			);
+			path = Split;
+			sourceTree = "<group>";
+		};
+		STAT1234567890ABCDEF9999 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				EXST0987654321FEDCBA0987 /* ExerciseStatsView.swift */,
+				PRST0987654321FEDCBA5678 /* ProgramStatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		6A0ADF2C84212D8D582E5395 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				AE8B903F079D584A914F7422 /* ProgressTabView.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		7B4F14485281D51F438F2296 /* Workouts */ = {
+			isa = PBXGroup;
+			children = (
+				E846362769B2F41A29A94EB9 /* WorkoutLogView.swift */,
+			);
+			path = Workouts;
+			sourceTree = "<group>";
+		};
+		80B89C6867D971F64D26F325 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				999D1D82AE175942C31A2D07 /* HealthKitSettingsView.swift */,
+				D1188529256C0D5DCC56AD06 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		9AE3D13751DE40A717203B67 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				089D1C6DB78C70C389DF00E7 /* AuthView.swift */,
+				656CE315442752F5E078488C /* MainTabView.swift */,
+				AABBCCDD11223344EEFF5566 /* History */,
+				F716652E3188FDF4BB25F5CC /* Nutrition */,
+				80B89C6867D971F64D26F325 /* Profile */,
+				6A0ADF2C84212D8D582E5395 /* Progress */,
+				35920DA7F773B8E35B44B366 /* Split */,
+				STAT1234567890ABCDEF9999 /* Stats */,
+				035EFFCE01A44DD60BFA5ED1 /* Today */,
+				7B4F14485281D51F438F2296 /* Workouts */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AABBCCDD11223344EEFF5566 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6A7B8C9D0E1F2 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		9FB3C778B1465DF47506BDE5 /* FitTrack */ = {
+			isa = PBXGroup;
+			children = (
+				21062746B7E486B1CE18E6BF /* Assets.xcassets */,
+				4DC92EA64FA76C7A468BA3F9 /* FitTrackApp.swift */,
+				F797FA91D40F8592BAA6597C /* Models */,
+				E2A569C5CF320244A94D2D4B /* Services */,
+				0F581130595A69F02D150591 /* ViewModels */,
+				9AE3D13751DE40A717203B67 /* Views */,
+			);
+			path = FitTrack;
+			sourceTree = "<group>";
+		};
+		AEA38702B705DAEA72C53EAD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				053108AC8BBB9B65EBA44741 /* FitTrack.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BFD518322F0B2E3A00F85D19 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E2A569C5CF320244A94D2D4B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				98924D0FD9ACFDDE4B51001A /* HealthKitService.swift */,
+				2C3315BEB8A24837465BB802 /* KeychainService.swift */,
+				7A0DB1A781EE9A85FF86B71E /* SupabaseClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F716652E3188FDF4BB25F5CC /* Nutrition */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Nutrition;
+			sourceTree = "<group>";
+		};
+		F797FA91D40F8592BAA6597C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				08AD0DB28074E37EFCD0279A /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D255A6C7D5D446F750DA7FED /* FitTrack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3B4A6B7657E5CB7FD38F812 /* Build configuration list for PBXNativeTarget "FitTrack" */;
+			buildPhases = (
+				522D69FECDF3C6955ABB05AD /* Sources */,
+				ACC500B6C58C6C6D9B7163C5 /* Resources */,
+				AF2C9E31E7A4151E26C25FD4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FitTrack;
+			packageProductDependencies = (
+				700751FAFAEB9883E87F9FA9 /* Supabase */,
+			);
+			productName = FitTrack;
+			productReference = 053108AC8BBB9B65EBA44741 /* FitTrack.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		15D5670798217E89438AFDD1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					D255A6C7D5D446F750DA7FED = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 2DE973B4615ED6F7AD148BC7 /* Build configuration list for PBXProject "FitTrack" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 301EE577968C3139AEBF90AF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1DDA79D624DD1F254F759897 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D255A6C7D5D446F750DA7FED /* FitTrack */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ACC500B6C58C6C6D9B7163C5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				976B243A0D675B99B8D52117 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		522D69FECDF3C6955ABB05AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBA256CF50AA03F67E2F1665 /* AuthView.swift in Sources */,
+				EXST1234567890ABCDEF1234 /* ExerciseStatsView.swift in Sources */,
+				2866A0315C8F389A005277A2 /* FitTrackApp.swift in Sources */,
+				BDFD725EB33FA4B7789FFB02 /* HealthKitService.swift in Sources */,
+				89ACD63E97B176F28F2ECD89 /* HealthKitSettingsView.swift in Sources */,
+				1A2B3C4D5E6F7A8B9C0D1E2F /* HistoryView.swift in Sources */,
+				DFC9EF06969CE2CC846B7701 /* KeychainService.swift in Sources */,
+				7FDDA706EADB452D32C274EF /* MainTabView.swift in Sources */,
+				D2B7741018D99C99F3E79646 /* Models.swift in Sources */,
+				C9DCB7A0174BBA4D42CDDE13 /* ProfileView.swift in Sources */,
+				PRST1234567890ABCDEF5678 /* ProgramStatsView.swift in Sources */,
+				17DDBEF2E0F3FEC277302AAC /* ProgressTabView.swift in Sources */,
+				0637F906050491EA8AD2FABB /* ProgressViewModel.swift in Sources */,
+				9C4DD60F6EB1EB711F748A98 /* SplitManagerView.swift in Sources */,
+				992A2B4F4363B12B9EE98B0C /* SupabaseClient.swift in Sources */,
+				DA55DA4F4C51BCB9DD9794E8 /* TodayView.swift in Sources */,
+				8239D0E2C0E525EB37F3D9C3 /* TodayViewModel.swift in Sources */,
+				62C393268A83D3FF9C76D11F /* WorkoutLogView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		34ACA5F35B812A7DA184ABF5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_ENTITLEMENTS = FitTrack/FitTrack.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S8ZVGKA766;
+				INFOPLIST_FILE = FitTrack/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fittrack2026.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C3C7D85B3B9A0EBDFA76DB0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C61039398119BC5109C7E733 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E5967CF56F8F3C8078B379C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = YES;
+				CODE_SIGN_ENTITLEMENTS = FitTrack/FitTrack.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S8ZVGKA766;
+				INFOPLIST_FILE = FitTrack/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fittrack2026.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2DE973B4615ED6F7AD148BC7 /* Build configuration list for PBXProject "FitTrack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C3C7D85B3B9A0EBDFA76DB0B /* Debug */,
+				C61039398119BC5109C7E733 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D3B4A6B7657E5CB7FD38F812 /* Build configuration list for PBXNativeTarget "FitTrack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5967CF56F8F3C8078B379C1 /* Debug */,
+				34ACA5F35B812A7DA184ABF5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1DDA79D624DD1F254F759897 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		700751FAFAEB9883E87F9FA9 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1DDA79D624DD1F254F759897 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 15D5670798217E89438AFDD1 /* Project object */;
+}
